@@ -1,8 +1,10 @@
 body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem; line-height: 1.6; color: #ffffff;
-    background-color: #313131;
+    background-color: #202020;
+    text-decoration-color: #ffffff;
+    text-align: center;
 }
-header { border-bottom: 2px solid #ddd; margin-bottom: 2rem; } 
-nav a { margin-right: 1rem; color: #4d91ff; text-decoration: none; }
+header { border-bottom: 2px solid #ddd; margin-bottom: 2rem; text-align: center; } 
+nav a { margin-right: 1rem; color: #8ac4ff; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 article { margin-bottom: 1rem; padding: 1rem; border: 1px solid #ddd; border-radius: 8px; }
-footer { margin-top: 3rem; font-size: 0.9rem; color: #667; }
+footer { margin-top: 3rem; font-size: 0.9rem; color: #bababa; }
