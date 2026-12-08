@@ -7,4 +7,4 @@ header { border-bottom: 2px solid #ddd; margin-bottom: 2rem; text-align: center;
 nav a { margin-right: 1rem; color: #8ac4ff; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 article { margin-bottom: 1rem; padding: 1rem; border: 1px solid #ddd; border-radius: 8px; }
-footer { margin-top: 3rem; font-size: 0.9rem; color: #ebebeb; }
+footer { margin-top: 3rem; font-size: 0.9rem; color: #ebebeb; text-decoration-color: #bababa; text-align: center; }
